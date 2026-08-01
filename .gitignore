@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Virtual Environments
+venv/
+.env
+
+# Installers
+*.dmg
+*.pkg
+*.zip
+
+# AI Models
+*.gguf
+
+# Ollama
+.ollama/
